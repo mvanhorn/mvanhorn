@@ -2,7 +2,7 @@
 
 [![X @mvanhorn](https://img.shields.io/badge/X-@mvanhorn-000?style=flat&logo=x)](https://x.com/mvanhorn) [![LinkedIn](https://img.shields.io/badge/LinkedIn-mattvanhorn-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/mattvanhorn)
 
-Co-founded [June](https://juneoven.com) ("self-driving oven," acquired by [Weber](https://github.com/webergrills)) and the company that became [Lyft](https://lyft.com). Building again, more soon. Open source: [last30days](https://github.com/mvanhorn/last30days-skill) 67k★ [Printing Press](https://github.com/mvanhorn/cli-printing-press) 4.9k★
+AI agent hacks & open source: [last30days](https://github.com/mvanhorn/last30days-skill) 89k★ [Printing Press](https://github.com/mvanhorn/cli-printing-press) 7.4k★. Building again. Co-founded [June](https://juneoven.com) ("self-driving oven," acquired by [Weber](https://github.com/webergrills)) and the company that became [Lyft](https://lyft.com).
 
 #### Building
 
@@ -1404,4 +1404,4 @@ Co-founded [June](https://juneoven.com) ("self-driving oven," acquired by [Weber
 - **[Telegram](https://github.com/mvanhorn/paperclip-plugin-telegram)** [![GitHub stars](https://img.shields.io/github/stars/mvanhorn/paperclip-plugin-telegram?style=flat&color=gold)](https://github.com/mvanhorn/paperclip-plugin-telegram) - Bidirectional Telegram bot: push notifications, bot commands, inline approve/reject buttons
 - **[ACP Runtime](https://github.com/mvanhorn/paperclip-plugin-acp)** [![GitHub stars](https://img.shields.io/github/stars/mvanhorn/paperclip-plugin-acp?style=flat&color=gold)](https://github.com/mvanhorn/paperclip-plugin-acp) - Run Claude Code, Codex, and Gemini CLI from any chat platform via Agent Client Protocol
 
-*Last updated: 2026-11-08*
+*Last updated: 2026-12-29*
